@@ -1,0 +1,12 @@
+{
+  "name": "aitube",
+  "version": "0.2.0",
+  "private": true,
+  "description": "AITube video catalog beta",
+  "scripts": {
+    "start": "node start.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
